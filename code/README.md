@@ -292,6 +292,5 @@ sudo systemctl start voyagerbot.service
 
 ---
 
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
+## License 
+Refer to the main repository for LICENSE. 
