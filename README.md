@@ -1,6 +1,5 @@
 # VOYAGER-BOT
 An Autonomous smart Luggage Bag project 
-# 🤖 VoyagerBot
 
 > An advanced autonomous robot control system built on Raspberry Pi 5 — featuring real-time video streaming, AI-powered voice control, color-based object tracking, and autonomous navigation.
 
@@ -11,7 +10,7 @@ An Autonomous smart Luggage Bag project
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![Next.js](https://img.shields.io/badge/Next.js-14-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-5-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white)](https://raspberrypi.com)
+Pi-5-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white)](https://raspberrypi.com)
 
 
 **[Demo Video](#demo) · [Documentation](#documentation) · [Quick Start](#quick-start) · [Hardware Setup](#hardware-setup)**
@@ -21,8 +20,6 @@ An Autonomous smart Luggage Bag project
 ---
 
 ## 📸 Demo
-
-> 📹 *Add your demo video/GIF here — e.g., `![Demo](assets/demo.gif)`*
 
 | Control Interface | Live Tracking | Telemetry Dashboard |
 |:-:|:-:|:-:|
@@ -110,12 +107,10 @@ An Autonomous smart Luggage Bag project
 ### Backend Setup (Raspberry Pi)
 
 ```bash
-git clone https://github.com/aka-nahal/voyagerbot.git
+git clone https://github.com/abdulrahman-alshuqri/VOYAGER-BOT.git
 cd voyagerbot/backend
 
 python3 -m venv venv
-source venv/bin/activate
-
 pip install -r requirements.txt
 python3 main.py
 ```
