@@ -10,7 +10,7 @@ An Autonomous smart Luggage Bag project
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![Next.js](https://img.shields.io/badge/Next.js-14-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.104+-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-Pi-5-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white)](https://raspberrypi.com)
+[![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-5-C51A4A?style=flat-square&logo=raspberry-pi&logoColor=white)](https://raspberrypi.com)
 
 
 **[Demo Video](#demo) · [Documentation](#documentation) · [Quick Start](#quick-start) · [Hardware Setup](#hardware-setup)**
@@ -111,6 +111,9 @@ git clone https://github.com/abdulrahman-alshuqri/VOYAGER-BOT.git
 cd voyagerbot/backend
 
 python3 -m venv venv
+source venv/bin/activate
+
+
 pip install -r requirements.txt
 python3 main.py
 ```
