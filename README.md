@@ -400,3 +400,12 @@ Built with ❤️ on Raspberry Pi 5
 [⬆ Back to top](#-voyagerbot)
 
 </div>
+
+---
+## My contribution
+
+VoyagerBot was a team project. As one of the team members, my role covered programming, connections (wiring/connectivity) and testing.
+
+![VoyagerBot smart trolley with Abdulrahman](assets/voyagerbot.jpg)
+
+![VoyagerBot internal electronics](assets/voyagerbot-internals.jpg)
